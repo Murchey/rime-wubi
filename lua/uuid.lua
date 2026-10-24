@@ -34,12 +34,7 @@ local M = {}
 
 function M.init(env)
 	randomseed(math.floor(os.time() + os.clock() * 1000))
-	local schema = env.engine.schema
-	if schema and schema.config then
-		M.uuid = schema.config:get_string(env.name_space:gsub("^*", "")) or "uuid"
-	else
-		M.uuid = "uuid"
-	end
+	M.uuid = env.engine.schema.config:get_string(env.name_space:gsub("^*", "")) or "uuid"
 end
 
 function M.func(input, seg, _)
