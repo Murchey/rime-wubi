@@ -12,7 +12,7 @@ patch:
     - schema: wubi86
     - schema: wubi86_trad
     - schema: wubi86_trad_pinyin
-    - schema: pinyin_simp
+    - schema: t9_pinyin
     - schema: rime_ice
 
   # Menu
