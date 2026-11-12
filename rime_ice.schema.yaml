@@ -5,7 +5,7 @@
 # 方案说明
 schema:
   schema_id: rime_ice
-  name: 雾凇拼音
+  name: 简体全拼
   version: "2026-03-08"
   author:
     - Dvel
