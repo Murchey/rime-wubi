@@ -12,7 +12,10 @@ name: pinyin_simp
 version: "0.2"
 sort: by_weight
 import_tables:
-  - pinyin_simp_ext
+  # 复用简繁全拼双拼包（雾凇）的基础词库：pinyin_simp_ext 本来就是从它的
+  # cn_dicts/base.dict.yaml 合并去重生成（实测 98.4% 重叠），直接导入可省 7.94MB。
+  # 本文件自身保留 AOSP PinyinIME 的字表（约 10 万条，含 base 没有的生僻单字）。
+  - cn_dicts/base
 ...
 鼥	ba	0
 釛	ba	0
